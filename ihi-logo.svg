@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100">
+
+  <!-- Arka plan + dış çerçeve -->
+  <rect x="2" y="2" width="96" height="96" rx="10" ry="10" fill="#ffffff" stroke="#2b78c4" stroke-width="2"></rect>
+
+  <defs>
+    <!-- Sütun gradyanları -->
+    <linearGradient id="bar1" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#0f71b8"></stop>
+      <stop offset="100%" stop-color="#1d86cc"></stop>
+    </linearGradient>
+
+    <linearGradient id="bar2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#1275bd"></stop>
+      <stop offset="100%" stop-color="#2b8fd6"></stop>
+    </linearGradient>
+
+    <linearGradient id="bar3" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#0f71b8"></stop>
+      <stop offset="100%" stop-color="#37b0e7"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Logo grubu -->
+  <g transform="translate(0,4)">
+    <!-- Alt yay -->
+    <path d="M15 56 Q50 64 85 56" fill="none" stroke="#2b8fd6" stroke-width="2.2" stroke-linecap="round"></path>
+
+    <!-- Sol kısa sütun -->
+    <rect x="22" y="38" width="10" height="16" fill="url(#bar1)" stroke="#0f71b8" stroke-width="1"></rect>
+
+    <!-- Orta sütun -->
+    <rect x="42" y="28" width="10" height="26" fill="url(#bar2)" stroke="#0f71b8" stroke-width="1"></rect>
+
+    <!-- Sağ yüksek sütun gövde -->
+    <rect x="62" y="18" width="10" height="34" fill="url(#bar3)" stroke="#0f71b8" stroke-width="1"></rect>
+    <!-- Sağ sütun üst blok -->
+    <rect x="62" y="8" width="10" height="9" fill="#37b0e7" stroke="#0f71b8" stroke-width="1"></rect>
+  </g>
+
+  <!-- Yazı -->
+  <text x="50" y="86" text-anchor="middle" font-size="10" font-family="Verdana, Arial, sans-serif" fill="#2b78c4">
+    i-hit rankings
+  </text>
+</svg>
